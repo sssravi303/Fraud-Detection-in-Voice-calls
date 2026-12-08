@@ -17,7 +17,7 @@ class Settings(BaseSettings):
     AI_SERVER_URL: str = "http://localhost:8000/analyze"
 
     # Security
-    ENCRYPTION_PASSWORD: str = "scamshield_password"
+    ENCRYPTION_PASSWORD: str = ""
 
     class Config:
         env_file = ".env"

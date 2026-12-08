@@ -20,7 +20,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 HF_TOKEN = os.getenv("HF_TOKEN", "")
 ADAPTER_ID = os.getenv("ADAPTER_ID", "sssravi303/qwen2-1.5b-cyber-instruct")
 BASE_MODEL_ID = "Qwen/Qwen2-1.5B-Instruct"
-ENCRYPTION_PASSWORD = "scamshield_password"
+ENCRYPTION_PASSWORD = os.getenv("ENCRYPTION_PASSWORD", "")
 
 # System Prompt
 SYSTEM_PROMPT = """
